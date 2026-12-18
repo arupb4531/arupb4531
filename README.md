@@ -1,71 +1,63 @@
-<div align="center">
-  <!-- Animated Typing SVG Header -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1000&color=00FF99&center=true&vCenter=true&width=600&lines=Hi,+I'm+Arup+Biswas+👋;B.Tech+CSE+Student+💻;AI+%26+Game+Dev+Enthusiast+🎮;Java+%26+Python+Developer+🐍" alt="Typing SVG" />
-</div>
+<img src="https://raw.githubusercontent.com/arupb4531/arupb4531/main/assets/dusk.svg" width="100%" alt="Arup Biswas · Creative coding and web development · ITER, SOA, Bhubaneswar, India">
 
----
+<p align="center">
+  <strong>Open to software development internships</strong>　 · 　<a href="mailto:arupb4531@gmail.com">Email me</a>　 · 　<a href="https://www.linkedin.com/in/arup-biswas-a50261255/">LinkedIn</a>　 · 　<a href="https://github.com/arupb4531?tab=repositories">All repositories ↗</a>
+</p>
 
-### 🚀 About Me
+I’m **Arup**, a B.Tech Computer Science student at ITER, Siksha ‘O’ Anusandhan. I like building tools that let people play with images, motion and sound. Lately I’ve been exploring how much visual detail I can keep while making a browser animation run smoothly.
 
-I am an enthusiastic B.Tech Computer Science and Engineering student at ITER-Siksha 'O' Anusandhan, actively seeking a software development internship to solve real-world problems.[cite: 1] 
+## Selected builds
 
-When I'm not studying Data Structures, Algorithms, or Computer Networks, I am focused on building impactful software solutions and exploring competitive programming.[cite: 1]
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://traceborn.vercel.app/"><img src="https://raw.githubusercontent.com/arupb4531/arupb4531/main/assets/traceborn.jpg" width="100%" alt="Traceborn studio showing a blue neon lion and tracing controls"></a>
+<h3>01　Traceborn</h3>
+<p>Turn a photo into a moving sketch. Try the neon lion, then scrub the timeline to see the contours appear before the color fills in.</p>
+<p><code>Canvas 2D</code> <code>JavaScript</code> <code>Whisper</code></p>
+<a href="https://traceborn.vercel.app/"><b>Try the studio ↗</b></a>　 · 　<a href="https://github.com/arupb4531/Traceborn">Source</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://ascii-motion-six.vercel.app/"><img src="https://raw.githubusercontent.com/arupb4531/arupb4531/main/assets/ascii-motion.jpg" width="100%" alt="ASCII Motion editor showing a colored wave built from text above a video timeline"></a>
+<h3>02　ASCII Motion</h3>
+<p>Rebuild video frames out of colored characters. Change the glyphs, compare the original and ASCII views, then export a clip.</p>
+<p><code>JavaScript</code> <code>Canvas</code> <code>Video</code></p>
+<a href="https://ascii-motion-six.vercel.app/"><b>Open the editor ↗</b></a>　 · 　<a href="https://github.com/arupb4531/ASCII-Motion">Source</a>
+</td>
+</tr>
+</table>
 
-* 🔭 **Currently working on:** An AI-based web platform designed to aggregate and review data from multiple external sources.
-* 🌱 **Currently mastering:** Java, Python, and full-stack web development.[cite: 1]
-* 🎯 **My interests:** Artificial Intelligence, Game Development, and building responsive UI/UX.[cite: 1]
-* 💬 **Ask me about:** Object-Oriented Programming, Database Management (MySQL/SQLite), and Django.[cite: 1]
-* 📫 **How to reach me:** arupb4531@gmail.com[cite: 1] | [LinkedIn](https://www.linkedin.com/in/arup-biswas-a50261255/)[cite: 1]
-* ⚡ **Fun Fact:** I'm a quick learner with a strong foundation built across my academic journey in West Bengal![cite: 1]
+| More projects | What to try | Demo |
+| :--- | :--- | :---: |
+| [Cosmic Love](https://github.com/arupb4531/Cosmic-Love) | Find a language among the stars in a WebGL galaxy of 117 translations. | [Explore ↗](https://cosmic-love-navy.vercel.app/) |
+| [KisanKart](https://github.com/arupb4531/KisanKart) | Browse a marketplace connecting farmers directly with buyers. | [Visit ↗](https://kisan-kart-rosy-beta.vercel.app/) |
+| [Ashen Oracle](https://github.com/arupb4531/Ashen-Oracle) | Pick a guide and ask about a boss fight, equipment or game lore. | [Ask ↗](https://ashen-oracle.vercel.app/) |
+| [Afosity Music](https://github.com/arupb4531/Afosity-Music) | Search for an artist and discover something to play next. | [Listen ↗](https://afosity-music.vercel.app/) |
+| [ASCII MOG](https://github.com/arupb4531/ASCII-MOG) | Turn a still image into a looping text animation. | [Create ↗](https://acii-mog.vercel.app/) |
 
----
+## Star Courier　·　Contribution flight
 
-### 💻 Tech Stack & Tools
+<a href="https://github.com/arupb4531/arupb4531/blob/main/game/1.md"><img src="https://raw.githubusercontent.com/arupb4531/arupb4531/main/assets/flight.svg" width="100%" alt="Animated spacecraft following my weekly contribution peaks. Select to play Star Courier."></a>
 
-<div align="center">
-  <!-- Programming Languages -->
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-  
-  <!-- Web Technologies -->
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  
-  <!-- Databases & Tools -->
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</div>
+**[▶ Play Star Courier](https://github.com/arupb4531/arupb4531/blob/main/game/1.md)**　 · 　Three puzzles, one delivery. Pick a launch port, decode the relay and save enough fuel to land.
 
----
+The ship follows my most active day each week and cruises down the middle during quiet weeks. A [Python script](https://github.com/arupb4531/arupb4531/blob/main/tools/flight.py) redraws the route daily from GitHub’s public contribution data.
 
-### 🏗️ Featured Academic Projects
+## At my desk
 
-* **[Student Management System]():** A Java-based application with full CRUD capabilities for managing and searching student records.[cite: 1]
-* **[To-Do List Web App]():** A responsive task management application built using Python, Django, SQLite, and Bootstrap.[cite: 1]
-* **[Personal Portfolio Website]():** A responsive, clean HTML/CSS interface showcasing my technical skills and project history.[cite: 1]
+**Languages**　 `Java` `Python` `JavaScript` `C`  
+**Web & data**　 `Django` `HTML` `CSS` `MySQL` `SQLite`  
+**Creative tools**　 `Canvas 2D` `Three.js` `WebGL` `GLSL`  
 
----
+<details>
+<summary><b>How I made Traceborn lighter on the browser</b></summary>
 
-### 🐍 The Crazy Feature: Interactive Contribution Snake
+The first version blurred and recolored a 1280 × 1000 canvas on every frame. I moved those effects into cached layers, limited preview playback to 24 fps and stopped the animation loop when paused.
 
+A 640 × 500 preview draws one quarter as many pixels per frame. Pausing restores the full canvas for still exports.
 
+[Read the renderer](https://github.com/arupb4531/Traceborn/blob/main/app.js)
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arupb4531/arupb4531/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arupb4531/arupb4531/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/arupb4531/arupb4531/output/github-contribution-grid-snake.svg">
-  </picture>
-</div>
+</details>
 
----
-
-### 📊 Real-Time GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=arupb4531&show_icons=true&theme=tokyonight" alt="Arup's GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=arupb4531&theme=tokyonight" alt="Arup's GitHub Streak" />
-</div>
+<p align="center"><br><b>Working on a creative tool or looking for an intern?</b><br><a href="mailto:arupb4531@gmail.com">arupb4531@gmail.com</a>　 · 　<a href="https://www.linkedin.com/in/arup-biswas-a50261255/">Connect on LinkedIn</a></p>
