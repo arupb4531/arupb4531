@@ -6,34 +6,50 @@
 
 I’m **Arup**, a B.Tech Computer Science student at ITER, Siksha ‘O’ Anusandhan. I like building tools that let people play with images, motion and sound. Lately I’ve been exploring how much visual detail I can keep while making a browser animation run smoothly.
 
+<p align="center"><a href="#selected-builds">Project gallery</a>　 / 　<a href="https://github.com/arupb4531/arupb4531/blob/main/game/1.md">Play Star Courier</a>　 / 　<a href="#how-pixels-become-characters">ASCII challenge</a></p>
+
 ## Selected builds
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://traceborn.vercel.app/"><img src="https://raw.githubusercontent.com/arupb4531/arupb4531/main/assets/traceborn.jpg" width="100%" alt="Traceborn studio showing a blue neon lion and tracing controls"></a>
+<a href="https://traceborn.vercel.app/"><img src="https://raw.githubusercontent.com/arupb4531/arupb4531/main/assets/traceborn.jpg" width="100%" alt="A blue neon lion in the Traceborn tracing studio"></a>
 <h3>01　Traceborn</h3>
-<p>Turn a photo into a moving sketch. Try the neon lion, then scrub the timeline to see the contours appear before the color fills in.</p>
-<p><code>Canvas 2D</code> <code>JavaScript</code> <code>Whisper</code></p>
-<a href="https://traceborn.vercel.app/"><b>Try the studio ↗</b></a>　 · 　<a href="https://github.com/arupb4531/Traceborn">Source</a>
+<p>The best moment is halfway through the reveal, when the lion’s mane is still a scattering of blue lines. Drag the timeline back to catch it.</p>
+<p><code>Canvas 2D · JavaScript</code></p>
+<a href="https://traceborn.vercel.app/"><b>Trace a photo ↗</b></a> · <a href="https://github.com/arupb4531/Traceborn">Code</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://ascii-motion-six.vercel.app/"><img src="https://raw.githubusercontent.com/arupb4531/arupb4531/main/assets/ascii-motion.jpg" width="100%" alt="ASCII Motion editor showing a colored wave built from text above a video timeline"></a>
+<a href="https://ascii-motion-six.vercel.app/"><img src="https://raw.githubusercontent.com/arupb4531/arupb4531/main/assets/ascii-motion.jpg" width="100%" alt="ASCII Motion timeline and a multicolored wave drawn with characters"></a>
 <h3>02　ASCII Motion</h3>
-<p>Rebuild video frames out of colored characters. Change the glyphs, compare the original and ASCII views, then export a clip.</p>
-<p><code>JavaScript</code> <code>Canvas</code> <code>Video</code></p>
-<a href="https://ascii-motion-six.vercel.app/"><b>Open the editor ↗</b></a>　 · 　<a href="https://github.com/arupb4531/ASCII-Motion">Source</a>
+<p>Split view makes it easy to see which details survive the conversion. Pause the demo and increase the font size until the wave starts to break apart.</p>
+<p><code>Canvas · Video</code></p>
+<a href="https://ascii-motion-six.vercel.app/"><b>Edit a clip ↗</b></a> · <a href="https://github.com/arupb4531/ASCII-Motion">Code</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://cosmic-love-navy.vercel.app/"><img src="https://raw.githubusercontent.com/arupb4531/arupb4531/main/assets/cosmic-love.jpg" width="100%" alt="A spiral galaxy made of thousands of multilingual phrases"></a>
+<h3>03　Cosmic Love</h3>
+<p>From a distance, the words look like stardust. Zoom in and you can read “I love you” in 117 languages. Try searching for Bengali.</p>
+<p><code>Three.js · GLSL</code></p>
+<a href="https://cosmic-love-navy.vercel.app/"><b>Fly through the galaxy ↗</b></a> · <a href="https://github.com/arupb4531/Cosmic-Love">Code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://acii-mog.vercel.app/"><img src="https://raw.githubusercontent.com/arupb4531/arupb4531/main/assets/ascii-mog.jpg" width="100%" alt="The ASCII MOG studio showing a ringed planet built from text"></a>
+<h3>04　ASCII MOG</h3>
+<p>Saturn’s rings are a good test of how few characters an image needs. Lower the density, check Compare, then try the Wave effect.</p>
+<p><code>JavaScript · GIF</code></p>
+<a href="https://acii-mog.vercel.app/"><b>Animate an image ↗</b></a> · <a href="https://github.com/arupb4531/ASCII-MOG">Code</a>
 </td>
 </tr>
 </table>
 
 | More projects | What to try | Demo |
 | :--- | :--- | :---: |
-| [Cosmic Love](https://github.com/arupb4531/Cosmic-Love) | Find a language among the stars in a WebGL galaxy of 117 translations. | [Explore ↗](https://cosmic-love-navy.vercel.app/) |
 | [KisanKart](https://github.com/arupb4531/KisanKart) | Browse a marketplace connecting farmers directly with buyers. | [Visit ↗](https://kisan-kart-rosy-beta.vercel.app/) |
 | [Ashen Oracle](https://github.com/arupb4531/Ashen-Oracle) | Pick a guide and ask about a boss fight, equipment or game lore. | [Ask ↗](https://ashen-oracle.vercel.app/) |
 | [Afosity Music](https://github.com/arupb4531/Afosity-Music) | Search for an artist and discover something to play next. | [Listen ↗](https://afosity-music.vercel.app/) |
-| [ASCII MOG](https://github.com/arupb4531/ASCII-MOG) | Turn a still image into a looping text animation. | [Create ↗](https://acii-mog.vercel.app/) |
 
 ## Star Courier　·　Contribution flight
 
@@ -42,6 +58,27 @@ I’m **Arup**, a B.Tech Computer Science student at ITER, Siksha ‘O’ Anusan
 **[▶ Play Star Courier](https://github.com/arupb4531/arupb4531/blob/main/game/1.md)**　 · 　Three puzzles, one delivery. Pick a launch port, decode the relay and save enough fuel to land.
 
 The ship follows my most active day each week and cruises down the middle during quiet weeks. A [Python script](https://github.com/arupb4531/arupb4531/blob/main/tools/flight.py) redraws the route daily from GitHub’s public contribution data.
+
+## How pixels become characters
+
+<a href="https://acii-mog.vercel.app/"><img src="https://raw.githubusercontent.com/arupb4531/arupb4531/main/assets/planet-scan.svg" width="100%" alt="A moving scanner converts an illustrated Saturn into a grid of ASCII characters"></a>
+
+**Which character makes the brightest highlight on a dark background?**　`.`　`+`　`@`
+
+<details>
+<summary>Reveal the answer and try a line of code</summary>
+
+**`@`** usually covers the most space with ink. Use a pale font on a dark canvas and it looks brighter than a dot. A row of symbols ordered by coverage is called a character ramp.
+
+```js
+const ramp = " .:-=+*#%@";
+const glyph = light => ramp[Math.round(light * (ramp.length - 1))];
+console.log([0, 0.25, 0.5, 0.75, 1].map(glyph).join(""));
+```
+
+Try reversing the ramp for dark text on a light background. In [ASCII MOG](https://acii-mog.vercel.app/), compare the result with the original image.
+
+</details>
 
 ## At my desk
 
