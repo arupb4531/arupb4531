@@ -1,0 +1,33 @@
+name: Contribution flight
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 2 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'tools/flight.py'
+      - '.github/workflows/flight.yml'
+permissions:
+  contents: write
+concurrency:
+  group: contribution-flight
+  cancel-in-progress: true
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render public activity
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/flight.py
+      - name: Update the chart only when it changes
+        run: |
+          git add assets/flight.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh contribution flight"
+          git push origin HEAD:main
