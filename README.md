@@ -1,7 +1,7 @@
 <img src="https://raw.githubusercontent.com/arupb4531/arupb4531/main/assets/dusk.svg" width="100%" alt="Arup Biswas · Creative coding and web development · ITER, SOA, Bhubaneswar, India">
 
 <p align="center">
-  <strong>Open to software development internships</strong>　 · 　<a href="mailto:arupb4531@gmail.com">Email me</a>　 · 　<a href="https://www.linkedin.com/in/arup-biswas-a50261255/">LinkedIn</a>　 · 　<a href="https://github.com/arupb4531?tab=repositories">All repositories ↗</a>
+  <strong>Open to software development internships</strong>　 · 　<a href="mailto:arupb4531@gmail.com">arupb4531@gmail.com</a>　 · 　<a href="https://www.linkedin.com/in/arup-biswas-a50261255/">LinkedIn</a>　 · 　<a href="https://github.com/arupb4531?tab=repositories">All repositories ↗</a>
 </p>
 
 I’m **Arup**, a B.Tech Computer Science student at ITER, Siksha ‘O’ Anusandhan. I like building tools that let people play with images, motion and sound. Lately I’ve been exploring how much visual detail I can keep while making a browser animation run smoothly.
