@@ -1,0 +1,67 @@
+name: Project screenshots
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/previews.yml']
+permissions:
+  contents: read
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Render public project demos in isolated browser contexts
+        run: |
+          npm install --ignore-scripts --no-audit --no-fund playwright-core@1.56.1
+          mkdir previews
+          node <<'JS'
+          const {chromium} = require('playwright-core')
+          ;(async()=>{
+            const browser=await chromium.launch({channel:'chrome',args:['--enable-unsafe-swiftshader','--use-angle=swiftshader']})
+            try {
+              for (const [name,url] of [
+                ['cosmic-love','https://cosmic-love-navy.vercel.app/'],
+                ['ascii-mog','https://acii-mog.vercel.app/']
+              ]) {
+                const p=await browser.newPage({viewport:{width:1320,height:820}})
+                p.on('pageerror',err=>console.log(name,err.message.slice(0,150)))
+                const response=await p.goto(url,{waitUntil:'load',timeout:60000})
+                if(!response.ok()||new URL(p.url()).origin!==new URL(url).origin)throw Error('Unexpected response for '+name)
+                await p.locator('canvas:visible').first().waitFor({timeout:30000})
+                await p.evaluate(()=>document.fonts.ready)
+                await p.waitForTimeout(name==='cosmic-love'?8500:2000)
+                await p.screenshot({path:'previews/'+name+'.jpg',quality:87,timeout:30000})
+                await p.close()
+              }
+            } finally {await browser.close()}
+          })()
+          JS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: previews
+          path: previews/*.jpg
+          retention-days: 1
+  publish:
+    needs: capture
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          name: previews
+          path: assets
+      - name: Refresh the gallery
+        run: |
+          git add assets/cosmic-love.jpg assets/ascii-mog.jpg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh Cosmic Love and ASCII MOG project screenshots"
+          git push origin HEAD:main
